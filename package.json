@@ -81,6 +81,7 @@
       "@electron-internal/extract-zip": "1.0.11"
     },
     "tar": "8.1.5",
+    "node-gyp": "13.2.0",
     "tmp": "0.2.7",
     "glob@^10": "14.0.8",
     "glob@^13": "14.0.8",
