@@ -11,7 +11,7 @@ Copy-Item -LiteralPath "out\make\inno\Tether-$version-Setup.exe" -Destination "$
 Expand-Archive -LiteralPath "out\make\zip\win32\x64\tether-win32-x64-$version.zip" -DestinationPath "$stage\portable"
 Copy-Item -LiteralPath (Get-Command node.exe).Source -Destination "$stage\node.exe"
 Copy-Item -LiteralPath 'node_modules\playwright-core' -Destination "$stage\node_modules" -Recurse
-Copy-Item -LiteralPath 'scripts\installer-trial.ps1','scripts\installer-profile.mjs','scripts\smoke-windows.mjs' -Destination "$stage\scripts"
+Copy-Item -LiteralPath 'scripts\installer-trial.ps1','scripts\installer-profile.mjs','scripts\smoke-windows.mjs','scripts\packaged-smoke.mjs' -Destination "$stage\scripts"
 Copy-Item -LiteralPath 'scripts\fixtures\terminal-smoke.cjs' -Destination "$stage\scripts\fixtures"
 $releases = Get-Content -LiteralPath installer\releases.json -Raw | ConvertFrom-Json
 foreach ($tag in @('v0.7.0','v0.8.1-beta.2')) {
